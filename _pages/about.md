@@ -16,6 +16,7 @@ My research focuses on **federated learning**, **robust and trustworthy machine 
 
 News
 ------
+* 12/2026: Four papers have been accepted by **AAAI 2027**. 
 * 11/2026: One paper on [hallucination detection](https://arxiv.org/pdf/2607.22661) has been accepted by **EACL 2027**.
 * 10/2026: I am listed among **World's Top 2% Scientists 2026**.
 * 08/2026: Five papers have been accepted by **ICDM 2026**.
