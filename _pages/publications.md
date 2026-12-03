@@ -18,6 +18,22 @@ author_profile: true
 
 ## Refereed Conference Papers
 -----
+* <span class="publication-title">GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection</span>   
+Haoran Dan, Junjun Pan, **Yue Tan**, Min Li, Enguang Zuo, Yixin Liu.  
+AAAI Conference on Artificial Intelligence (**AAAI**), 2027. 
+
+* <span class="publication-title">SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring</span>  
+Enguang Zuo, Lei Song, **Yue Tan**, Cheng Chen, Chen Chen, Yixin Liu.  
+AAAI Conference on Artificial Intelligence (**AAAI**), 2027. 
+
+* <span class="publication-title">CORE: In-Context Reconstruction for Unified Tabular Anomaly Detection</span> \[[PDF](https://arxiv.org/pdf/2607.27615)\]  
+Yunfeng Zhao, Qingfeng Chen, **Yue Tan**, Shiyuan Li, Yili Wang, Yixin Liu, Shirui Pan.  
+AAAI Conference on Artificial Intelligence (**AAAI**), 2027. 
+
+* <span class="publication-title">DeMTS: Denoising Trajectories as Multivariate Time Series for Hallucination Detection in Diffusion Language Models</span> \[[PDF](https://arxiv.org/pdf/2608.14632)\]  
+Xin Zhang, Yili Wang, **Yue Tan**, Xin He, Yanyu Qian, Yixin Liu, Yi Chang, Shirui Pan, Xin Wang.  
+AAAI Conference on Artificial Intelligence (**AAAI**), 2027. 
+
 * <span class="publication-title">TRE: Training-Free Hallucination Detection for Diffusion Language Models</span> \[[PDF](https://arxiv.org/pdf/2607.22661)\]  
 Pengcheng Weng\*, Yanyu Qian\*, **Yue Tan**\*, Yixin Liu.  
 European Chapter of the Association for Computational Linguistics (**EACL**), 2027.
