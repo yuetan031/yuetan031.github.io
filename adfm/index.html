@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive survey hub for Anomaly Detection Foundation Models: taxonomy, statistics, and a curated paper list.">
+  <title>ADFM Survey Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="expanded.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="nav-shell">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#top"><span class="brand-mark">A</span><span>ADFM Survey</span></a>
+      <div class="nav-links">
+        <a href="#taxonomy">Taxonomy</a><a href="#statistics">Statistics</a><a href="#papers">Papers</a><a href="#cite">Cite</a>
+      </div>
+      <button class="menu" type="button" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="eyebrow"><span></span> Survey companion · 2026</div>
+      <h1>Anomaly Detection<br><em>Foundation Models</em></h1>
+      <p class="hero-copy">A challenge-oriented map of the emerging one-for-all paradigm for anomaly detection—connecting heterogeneous inputs, transferable knowledge, and target-specific scoring.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#taxonomy">Explore the taxonomy</a>
+        <a class="button ghost" href="#papers">Browse papers</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong id="hero-total">240</strong><span>reference papers</span></div>
+        <div><strong id="hero-modalities">7</strong><span>modality groups</span></div>
+        <div><strong>3 × 3</strong><span>taxonomy branches</span></div>
+        <div><strong id="hero-years">1993–27</strong><span>year coverage</span></div>
+      </div>
+      <div class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </section>
+
+    <section class="thesis band">
+      <div class="wrap thesis-grid">
+        <div><p class="kicker">The central question</p><h2>How do we move from a detector for one dataset to a model for <em>unseen domains?</em></h2></div>
+        <p>ADFMs learn reusable anomaly-detection knowledge across source datasets, then adapt it to previously unseen targets. The survey organizes this journey around the three bottlenecks that every generalist detector must solve.</p>
+      </div>
+    </section>
+
+    <section id="taxonomy" class="section wrap">
+      <div class="section-head">
+        <div><p class="kicker">Core of the paper</p><h2>A challenge-oriented taxonomy</h2></div>
+        <p>Select a stage to inspect its question, role, and three method families.</p>
+      </div>
+      <div class="pipeline" role="tablist" aria-label="ADFM taxonomy stages">
+        <button class="stage active" role="tab" aria-selected="true" data-stage="alignment"><small>01 · INPUT</small><b>Cross-Domain<br>Input Alignment</b><span>Unify heterogeneous data</span></button>
+        <div class="connector"><span></span></div>
+        <button class="stage" role="tab" aria-selected="false" data-stage="learning"><small>02 · LEARN</small><b>Transferable<br>Knowledge Learning</b><span>Generalize AD knowledge</span></button>
+        <div class="connector"><span></span></div>
+        <button class="stage" role="tab" aria-selected="false" data-stage="measurement"><small>03 · SCORE</small><b>Data-Specific<br>Anomaly Measurement</b><span>Respect target normality</span></button>
+      </div>
+      <div class="taxonomy-detail" aria-live="polite">
+        <div class="detail-intro"><p class="mono" id="tax-question">Q1 · How can data from diverse domains be aligned into a unified model input space?</p><h3 id="tax-title">Cross-Domain Input Alignment</h3><p id="tax-desc">Maps inputs with different dimensions, semantics, and structures into a common anomaly-sensitive space.</p></div>
+        <div class="branch-grid" id="branch-grid"></div>
+      </div>
+    </section>
+
+    <section id="statistics" class="section stats-section">
+      <div class="wrap">
+        <div class="section-head light"><div><p class="kicker">Literature landscape</p><h2>240 papers, two views</h2></div><p>Taxonomy counts follow the survey text exactly: a paper receives a category tag only when it is cited in that category's section, so dimensions may be untagged or contain multiple tags.</p></div>
+        <div class="stat-panels">
+          <article class="stat-panel"><div class="stat-panel-head"><h3>By modality</h3><span>All references</span></div><div class="stats-layout"><div class="donut-wrap"><div class="donut" id="donut"><div><strong id="donut-total">240</strong><span>papers</span></div></div></div><div class="bars" id="bars"></div></div></article>
+          <article class="stat-panel taxonomy-stats"><div class="stat-panel-head"><h3>By taxonomy category</h3><span>Section-level citations</span></div><div id="tax-stats"></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="papers" class="section wrap papers-section">
+      <div class="section-head">
+        <div><p class="kicker">Awesome-style index</p><h2>Complete reference library</h2></div>
+        <p>Search all 240 BibTeX entries and filter them by modality or taxonomy branch.</p>
+      </div>
+      <div class="paper-toolbar">
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search method, venue, or backbone…" autocomplete="off"></label>
+        <div class="filters" id="filters" aria-label="Filter by modality"></div>
+        <label class="select-wrap"><select id="tax-filter" aria-label="Filter by taxonomy"><option value="All">All taxonomy</option></select></label>
+      </div>
+      <div class="paper-count"><span id="visible-count">240</span> papers matched <button id="reset" type="button">Reset filters</button></div>
+      <div class="paper-groups" id="paper-groups"></div>
+      <button class="load-more" id="load-more" type="button">Show more papers</button>
+      <p class="data-note">All entries are parsed from the supplied BibTeX library. “PDF” is a verified open-access direct link; “Find PDF” opens an exact-title PDF search. Code links are shown only when an official or author-provided repository could be verified.</p>
+    </section>
+
+    <section id="cite" class="section cite-section">
+      <div class="wrap cite-grid">
+        <div><p class="kicker">Reference</p><h2>Cite this survey</h2><p>If this taxonomy or literature hub supports your research, please cite the manuscript.</p></div>
+        <div class="citation-card">
+          <div class="citation-tabs"><button class="active" data-cite="text">Plain text</button><button data-cite="bibtex">BibTeX</button><button id="copy-cite" class="copy">Copy</button></div>
+          <pre id="citation-text">Tan, Y., Liu, Y., Pan, J., Li, S., Yan, K., Zuo, E., Xia, F., & Pan, S. “Anomaly Detection Foundation Models: A Survey.” Manuscript, 2026.</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><div class="brand"><span class="brand-mark">A</span><span>ADFM Survey</span></div><p>Built as an interactive companion to the survey.</p><a href="#top">Back to top</a></div></footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
