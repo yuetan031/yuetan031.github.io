@@ -8,8 +8,47 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261216-1">
   <link rel="stylesheet" href="expanded.css">
+  <style>
+    .hero-highlights{max-width:840px;margin:30px 0 0;padding:0;list-style:none;display:grid;gap:13px}
+    .hero-highlights li{position:relative;padding-left:24px;color:#42534f;font-size:18px;line-height:1.55}
+    .hero-highlights li::before{content:"";position:absolute;left:0;top:.72em;width:9px;height:9px;border-radius:2px;background:var(--mint);transform:rotate(45deg)}
+    .hero-highlights strong{color:var(--ink);font-weight:800}
+    .thesis-grid{grid-template-columns:1.04fr .96fr;gap:34px;align-items:center}
+    .thesis-copy{display:grid;gap:28px}
+    .thesis-question{padding-left:20px;border-left:3px solid var(--acid)}
+    .thesis-question h2{font-size:clamp(25px,2.8vw,36px);line-height:1.08;letter-spacing:-.04em;margin:0 0 12px}
+    .thesis-question h2 em{color:var(--acid)}
+    .thesis-question p{margin:0;color:#c2d0cb;font-size:14px;line-height:1.65}
+    .thesis-figure{margin:0;padding:10px;background:#fff;border:1px solid #315047;border-radius:18px;box-shadow:0 18px 42px rgba(0,0,0,.22);overflow:hidden}
+    .thesis-figure img{display:block;width:100%;height:auto;border-radius:10px}
+    .stage b{font-size:18px;line-height:1.2}
+    .stage[data-stage="measurement"] b{font-size:17px}
+    .stats-section .section-head{align-items:center}
+    #landscape-total sup{font-size:.42em;line-height:0;vertical-align:super;margin-left:4px;color:var(--acid)}
+    .landscape-footnote{max-width:980px;margin:-32px 0 48px;color:#b9cac4;font-size:13px;line-height:1.65}
+    .landscape-footnote sup{color:var(--acid);font:500 12px "DM Mono",monospace;margin-right:5px}
+    .landscape-footnote a{color:var(--acid);text-decoration:none;border-bottom:1px solid rgba(203,255,67,.45)}
+    .landscape-footnote a:hover{border-bottom-color:var(--acid)}
+    .taxonomy-head{align-items:center;margin-bottom:48px;padding-bottom:36px;border-bottom:1px solid var(--line)}
+    .taxonomy-head>div{max-width:470px}
+    .taxonomy-summary{margin:24px 0 0;color:var(--muted);font-size:14px;line-height:1.72}
+    .taxonomy-summary em{font-style:italic;color:#40534e}
+    .taxonomy-summary strong{font-weight:800;color:var(--ink)}
+    .taxonomy-figure{width:min(54%,610px);margin:0;padding:0;background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 14px 32px rgba(16,37,32,.09)}
+    .taxonomy-figure img{display:block;width:100%;height:auto}
+    .taxonomy-detail{grid-template-columns:.78fr 1.22fr;gap:44px;align-items:start}
+    .detail-intro .branch-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:30px}
+    .detail-intro .branch{min-height:68px;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:center;padding:14px 16px}
+    .detail-intro .branch small{font:500 12px "DM Mono";color:var(--acid)}
+    .detail-intro .branch h4{margin:0;font-size:15px}
+    .detail-visual{min-width:0}
+    .detail-figure{margin:0;padding:7px;background:#fff;border:1px solid #35544b;border-radius:15px;overflow:hidden}
+    .detail-figure img{display:block;width:100%;height:560px;object-fit:contain;object-position:top center}
+    @media(max-width:850px){.thesis-grid{grid-template-columns:1fr;gap:38px}.taxonomy-head{align-items:flex-start}.taxonomy-figure{width:min(100%,610px)}.taxonomy-detail{grid-template-columns:1fr}.detail-figure img{height:auto;max-height:720px}}
+    @media(max-width:520px){.thesis-copy{gap:24px}.thesis-question{padding-left:15px}.thesis-question h2{font-size:23px}.thesis-question p{font-size:14px}.thesis-figure{padding:5px;border-radius:12px}.taxonomy-head{padding-bottom:26px}.taxonomy-figure{padding:1px;border-radius:10px}.detail-figure{padding:3px}.detail-figure img{max-height:560px}}
+  </style>
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
@@ -25,52 +64,81 @@
 
   <main id="top">
     <section class="hero wrap">
-      <div class="eyebrow"><span></span> Survey companion · 2026</div>
+      <div class="eyebrow"><span></span> Survey Paper · 2027</div>
       <h1>Anomaly Detection<br><em>Foundation Models</em></h1>
-      <p class="hero-copy">A challenge-oriented map of the emerging one-for-all paradigm for anomaly detection—connecting heterogeneous inputs, transferable knowledge, and target-specific scoring.</p>
+      <ul class="hero-copy hero-highlights">
+        <li><strong>Comprehensive and up-to-date survey</strong> of the rapidly evolving field of anomaly detection foundation models (ADFMs)</li>
+        <li><strong>Challenge-oriented taxonomy</strong> covering cross-domain input alignment, transferable knowledge learning, and data-specific anomaly measurement</li>
+        <li><strong>Modality-centric analysis and abundant resources</strong> summarizing the development and research trends of ADFMs for different data modalities</li>
+      </ul>
       <div class="hero-actions">
         <a class="button primary" href="#taxonomy">Explore the taxonomy</a>
         <a class="button ghost" href="#papers">Browse papers</a>
       </div>
       <div class="hero-meta">
-        <div><strong id="hero-total">240</strong><span>reference papers</span></div>
-        <div><strong id="hero-modalities">7</strong><span>modality groups</span></div>
+        <div><strong id="hero-total">200+</strong><span>reference papers</span></div>
+            <div><strong id="hero-modalities">6</strong><span>modality groups</span></div>
         <div><strong>3 × 3</strong><span>taxonomy branches</span></div>
-        <div><strong id="hero-years">1993–27</strong><span>year coverage</span></div>
+        <div><strong id="hero-years">2023–2027</strong><span>year coverage</span></div>
       </div>
       <div class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </section>
 
     <section class="thesis band">
       <div class="wrap thesis-grid">
-        <div><p class="kicker">The central question</p><h2>How do we move from a detector for one dataset to a model for <em>unseen domains?</em></h2></div>
-        <p>ADFMs learn reusable anomaly-detection knowledge across source datasets, then adapt it to previously unseen targets. The survey organizes this journey around the three bottlenecks that every generalist detector must solve.</p>
+        <div class="thesis-copy">
+          <div class="thesis-question">
+            <h2>What are <em>ADFMs</em>?</h2>
+            <p>Anomaly detection foundation models (ADFMs) acquire transferable anomaly detection knowledge from large-scale and diverse data, enabling a unified model to detect anomalies across previously unseen datasets, domains, and application scenarios.</p>
+          </div>
+          <div class="thesis-question">
+            <h2>Why do we need <em>ADFMs</em>?</h2>
+            <p>Conventional anomaly detection requires separate models for individual datasets, resulting in high training and deployment costs, strong dependence on target-domain data, and limited generalization. ADFMs address these limitations through a one-for-all paradigm, enabling more efficient, generalizable, and scalable anomaly detection.</p>
+          </div>
+        </div>
+        <figure class="thesis-figure">
+          <img src="assets/intro-paradigm-comparison.png" alt="Comparison between dataset-specific anomaly detection and the foundation model paradigm, showing separate detectors versus a shared ADFM for unseen domains.">
+        </figure>
       </div>
     </section>
 
     <section id="taxonomy" class="section wrap">
-      <div class="section-head">
-        <div><p class="kicker">Core of the paper</p><h2>A challenge-oriented taxonomy</h2></div>
-        <p>Select a stage to inspect its question, role, and three method families.</p>
+      <div class="section-head taxonomy-head">
+        <div>
+          <p class="kicker">Core of the paper</p>
+          <h2>A challenge-oriented taxonomy</h2>
+          <p class="taxonomy-summary">Developing ADFMs involves three fundamental challenges: <em>how to handle heterogeneous data from different domains</em>, <em>how to acquire transferable anomaly detection knowledge</em>, and <em>how to reliably measure abnormality in unseen datasets</em>. Accordingly, we establish a challenge-oriented taxonomy along three dimensions: <strong>Cross-Domain Input Alignment</strong>, <strong>Transferable Knowledge Learning</strong>, and <strong>Data-Specific Anomaly Measurement</strong>.</p>
+        </div>
+        <figure class="taxonomy-figure">
+          <img src="assets/adfm-pipeline.png" alt="Overview of the ADFM training and testing pipeline, organized around cross-domain input alignment, transferable knowledge learning, and data-specific anomaly measurement.">
+        </figure>
       </div>
       <div class="pipeline" role="tablist" aria-label="ADFM taxonomy stages">
         <button class="stage active" role="tab" aria-selected="true" data-stage="alignment"><small>01 · INPUT</small><b>Cross-Domain<br>Input Alignment</b><span>Unify heterogeneous data</span></button>
         <div class="connector"><span></span></div>
         <button class="stage" role="tab" aria-selected="false" data-stage="learning"><small>02 · LEARN</small><b>Transferable<br>Knowledge Learning</b><span>Generalize AD knowledge</span></button>
         <div class="connector"><span></span></div>
-        <button class="stage" role="tab" aria-selected="false" data-stage="measurement"><small>03 · SCORE</small><b>Data-Specific<br>Anomaly Measurement</b><span>Respect target normality</span></button>
+        <button class="stage" role="tab" aria-selected="false" data-stage="measurement"><small>03 · SCORE</small><b>Data-Specific<br>Anomaly Measurement</b><span>Adapt to target normality</span></button>
       </div>
       <div class="taxonomy-detail" aria-live="polite">
-        <div class="detail-intro"><p class="mono" id="tax-question">Q1 · How can data from diverse domains be aligned into a unified model input space?</p><h3 id="tax-title">Cross-Domain Input Alignment</h3><p id="tax-desc">Maps inputs with different dimensions, semantics, and structures into a common anomaly-sensitive space.</p></div>
-        <div class="branch-grid" id="branch-grid"></div>
+        <div class="detail-intro">
+          <p class="mono" id="tax-question">Q1 · How can data from diverse domains be aligned into a unified model input space?</p>
+          <h3 id="tax-title">Cross-Domain Input Alignment</h3>
+          <p id="tax-desc">Maps inputs with different dimensions, semantics, and structures into a common anomaly-sensitive space.</p>
+          <div class="branch-grid" id="branch-grid"></div>
+        </div>
+        <div class="detail-visual">
+          <figure class="detail-figure"><img id="tax-detail-image" src="assets/taxonomy-alignment.png" alt="Method families for Cross-Domain Input Alignment."></figure>
+        </div>
       </div>
     </section>
 
     <section id="statistics" class="section stats-section">
       <div class="wrap">
-        <div class="section-head light"><div><p class="kicker">Literature landscape</p><h2>240 papers, two views</h2></div><p>Taxonomy counts follow the survey text exactly: a paper receives a category tag only when it is cited in that category's section, so dimensions may be untagged or contain multiple tags.</p></div>
+        <div class="section-head light"><div><p class="kicker">Literature landscape</p><h2 id="landscape-total">200+ papers<sup aria-hidden="true">*</sup></h2></div><p>ADFMs for mainstream modalities including unstructured modalities (images, videos, and text/log data) and structured modalities (time series, tabular data, and graphs).</p></div>
+        <p class="landscape-footnote"><sup aria-hidden="true">*</sup>This literature library is continuously updated as new ADFM research emerges. If your work falls within this field and should be included, please contact <a href="mailto:yue.tan@griffith.edu.au">yue.tan@griffith.edu.au</a>. As the manuscript has limited space, this webpage provides broader coverage than the paper.</p>
         <div class="stat-panels">
-          <article class="stat-panel"><div class="stat-panel-head"><h3>By modality</h3><span>All references</span></div><div class="stats-layout"><div class="donut-wrap"><div class="donut" id="donut"><div><strong id="donut-total">240</strong><span>papers</span></div></div></div><div class="bars" id="bars"></div></div></article>
+          <article class="stat-panel"><div class="stat-panel-head"><h3>By modality</h3><span>Curated landscape</span></div><div class="stats-layout"><div class="donut-wrap"><div class="donut" id="donut"><div><strong id="donut-total">200+</strong><span>papers</span></div></div></div><div class="bars" id="bars"></div></div></article>
           <article class="stat-panel taxonomy-stats"><div class="stat-panel-head"><h3>By taxonomy category</h3><span>Section-level citations</span></div><div id="tax-stats"></div></article>
         </div>
       </div>
@@ -78,18 +146,18 @@
 
     <section id="papers" class="section wrap papers-section">
       <div class="section-head">
-        <div><p class="kicker">Awesome-style index</p><h2>Complete reference library</h2></div>
-        <p>Search all 240 BibTeX entries and filter them by modality or taxonomy branch.</p>
+        <div><p class="kicker">Paper Explorer</p><h2>Complete reference library</h2></div>
+        <p>Search all reference papers and filter them by modality or taxonomy branch.</p>
       </div>
       <div class="paper-toolbar">
         <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search method, venue, or backbone…" autocomplete="off"></label>
         <div class="filters" id="filters" aria-label="Filter by modality"></div>
         <label class="select-wrap"><select id="tax-filter" aria-label="Filter by taxonomy"><option value="All">All taxonomy</option></select></label>
       </div>
-      <div class="paper-count"><span id="visible-count">240</span> papers matched <button id="reset" type="button">Reset filters</button></div>
+      <div class="paper-count"><span id="visible-count">201</span> papers matched <button id="reset" type="button">Reset filters</button></div>
       <div class="paper-groups" id="paper-groups"></div>
       <button class="load-more" id="load-more" type="button">Show more papers</button>
-      <p class="data-note">All entries are parsed from the supplied BibTeX library. “PDF” is a verified open-access direct link; “Find PDF” opens an exact-title PDF search. Code links are shown only when an official or author-provided repository could be verified.</p>
+      <p class="data-note">This curated library combines papers cited in the survey's taxonomy sections with additional modality-index papers from the companion workbook. Taxonomy tags are shown only when supported by the survey text or the workbook's taxonomy evidence. PDF and code links are enabled only when a direct paper link or an official/author-provided repository is available.</p>
     </section>
 
     <section id="cite" class="section cite-section">
@@ -97,14 +165,14 @@
         <div><p class="kicker">Reference</p><h2>Cite this survey</h2><p>If this taxonomy or literature hub supports your research, please cite the manuscript.</p></div>
         <div class="citation-card">
           <div class="citation-tabs"><button class="active" data-cite="text">Plain text</button><button data-cite="bibtex">BibTeX</button><button id="copy-cite" class="copy">Copy</button></div>
-          <pre id="citation-text">Tan, Y., Liu, Y., Pan, J., Li, S., Yan, K., Zuo, E., Xia, F., & Pan, S. “Anomaly Detection Foundation Models: A Survey.” Manuscript, 2026.</pre>
+          <pre id="citation-text">Tan, Y., Liu, Y., Pan, J., Li, S., Yan, K., Zuo, E., Xia, F., & Pan, S. “Anomaly Detection Foundation Models: A Survey.” Manuscript, 2027.</pre>
         </div>
       </div>
     </section>
   </main>
 
   <footer><div class="wrap"><div class="brand"><span class="brand-mark">A</span><span>ADFM Survey</span></div><p>Built as an interactive companion to the survey.</p><a href="#top">Back to top</a></div></footer>
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script src="data.js?v=20261216-1"></script>
+  <script src="app.js?v=20261216-1"></script>
 </body>
 </html>
