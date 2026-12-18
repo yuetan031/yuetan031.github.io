@@ -18,11 +18,19 @@ author_profile: true
 
 ## Refereed Conference Papers
 -----
-* <span class="publication-title">GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection</span>   
+* <span class="publication-title">Unified Graph Anomaly Detection with Target-Context Evidence Reconstruction</span>   
+Junjun Pan, **Yue Tan**, Yixin Liu, Yu Zheng, Can Wang, Alan Wee-Chung Liew, Shirui Pan.  
+International Conference on Learning Representations (**ICLR**), 2027. 
+
+* <span class="publication-title">Is Real-World Training Data Necessary for Generalist Graph Anomaly Detection?</span> \[[PDF](https://arxiv.org/pdf/2610.12167)\]  
+Yujing Liu, Yixin Liu, **Yue Tan**, Xiaofeng Cao, Alan Wee-Chung Liew, Heng Tao Shen, Shirui Pan.  
+International Conference on Learning Representations (**ICLR**), 2027. 
+
+* <span class="publication-title">GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection</span> \[[PDF](https://arxiv.org/pdf/2612.16458)\]  
 Haoran Dan, Junjun Pan, **Yue Tan**, Min Li, Enguang Zuo, Yixin Liu.  
 AAAI Conference on Artificial Intelligence (**AAAI**), 2027. 
 
-* <span class="publication-title">SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring</span>  
+* <span class="publication-title">SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring</span> \[[PDF](https://arxiv.org/pdf/2612.16459)\]    
 Enguang Zuo, Lei Song, **Yue Tan**, Cheng Chen, Chen Chen, Yixin Liu.  
 AAAI Conference on Artificial Intelligence (**AAAI**), 2027. 
 
