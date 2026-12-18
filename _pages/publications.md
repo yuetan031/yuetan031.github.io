@@ -58,7 +58,7 @@ IEEE International Conference on Data Mining (**ICDM**), 2026.
 Yumeng Dai, **Yue Tan**, Yixin Liu, Chenxu Wang, Pinghui Wang, Tao Qin.  
 IEEE International Conference on Data Mining (**ICDM**), 2026.
 
-* <span class="publication-title">DiFA: Dual Evidence Fusion and Aggregation for Token-Level Text Anomaly Detection</span>  
+* <span class="publication-title">DiFA: Dual Evidence Fusion and Aggregation for Token-Level Text Anomaly Detection</span>  \[[PDF](https://arxiv.org/pdf/2609.22136)\]   
 Yanyu Qian, Pengcheng Weng, **Yue Tan**, Enguang Zuo, Yixin Liu, Shirui Pan.  
 IEEE International Conference on Data Mining (**ICDM**), 2026.
 
